@@ -24,3 +24,6 @@ Optional dependencies are:
 - glfw3: use system GLFW libraries
 - flite: narrator support
 - orca:  screen reader support
+
+11.1.1 is the last version supported by stock Slackware-15. Newer
+versions require GCC 12/LLVM 16.
