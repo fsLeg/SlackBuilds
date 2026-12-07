@@ -24,6 +24,5 @@ Optional dependencies (autodetected):
 - llhttp - if not present, then a bundled version will be used
 - rubygem-ronn - if present at build time, man pages will be
   re-generated
-- GeoIP
 - libmaxmind
 - oath-toolkit
